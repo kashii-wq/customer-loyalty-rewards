@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(database\.sql|\.env|README\.md|ASSUMPTIONS\.md|AI_LOG\.md|ARCHITECTURE\.md|MANUAL_TESTS\.md)$">
+    Require all denied
+</FilesMatch>
